@@ -1,0 +1,131 @@
+{
+  "intents": [
+
+    {"tag": "greeting",
+     "patterns": ["hi", "hello", "hey", "good morning", "good afternoon", "what's up", "yo", "how are you"],
+     "responses": ["Hello! How can I assist you today?", "Hi there! How may I help you?", "Hey! What can I do for you today?"]},
+
+    {"tag": "goodbye",
+     "patterns": ["bye", "goodbye", "see you", "see you later", "talk to you later"],
+     "responses": ["Goodbye! Have a great day.", "See you soon!", "Bye! Glad to help."]},
+
+    {"tag": "thanks",
+     "patterns": ["thanks", "thank you", "appreciate it", "thx", "thanks a lot"],
+     "responses": ["You're welcome!", "Glad I could help!", "Anytime!"]},
+
+    {"tag": "who_are_you",
+     "patterns": ["who are you", "what are you", "what is your name", "tell me about yourself"],
+     "responses": ["I'm your virtual assistant, here to help with orders, payments, and more!", "I'm an AI-powered customer service bot."]},
+
+    {"tag": "help",
+     "patterns": ["help", "support", "i need assistance", "can you help me"],
+     "responses": ["Of course! Tell me what you need help with — orders, refunds, or account issues."]},
+
+
+    {"tag": "order_status",
+     "patterns": ["where is my order", "track my order", "order status", "track package", "when will my order arrive", "order tracking"],
+     "responses": ["Please share your order ID so I can check the delivery status.", "Sure, provide your order ID and I’ll track it for you."]},
+
+    {"tag": "cancel_order",
+     "patterns": ["cancel my order", "i want to cancel my order", "stop the order", "how do i cancel my order"],
+     "responses": ["You can cancel your order within 24 hours. Please provide your order ID to confirm cancellation."]},
+
+    {"tag": "place_order",
+     "patterns": ["i want to place an order", "order something", "buy a product", "make a purchase"],
+     "responses": ["Sure! What would you like to order?", "You can browse our catalog and add items to your cart."]},
+
+    {"tag": "change_order",
+     "patterns": ["change my order", "update my order", "modify my order", "add item to my order"],
+     "responses": ["I can help with that. Please share your order ID and what changes you'd like to make."]},
+
+
+    {"tag": "payment_issue",
+     "patterns": ["payment failed", "transaction not going through", "payment not working", "error during payment"],
+     "responses": ["Sorry for the trouble. Could you tell me your payment method? I’ll help you troubleshoot." ]},
+
+    {"tag": "refund",
+     "patterns": ["i want a refund", "how to get a refund", "refund policy", "return item", "get my money back"],
+     "responses": ["Our refund policy allows returns within 30 days. Would you like to initiate a refund request?"]},
+
+    {"tag": "discounts",
+     "patterns": ["any discounts", "do you have offers", "promo codes", "sales available"],
+     "responses": ["We have seasonal offers and promo codes. Check our offers page or subscribe to our newsletter for updates!"]},
+
+    {"tag": "payment_methods",
+     "patterns": ["what payment methods do you accept", "can i pay with paypal", "do you take credit cards"],
+     "responses": ["We accept credit/debit cards, PayPal, and UPI payments."]},
+
+
+    {"tag": "delivery_time",
+     "patterns": ["when will my order arrive", "delivery time", "expected delivery", "how long does shipping take"],
+     "responses": ["Standard delivery takes 3–5 business days. Would you like to check a specific order?"]},
+
+    {"tag": "shipping_cost",
+     "patterns": ["how much is shipping", "delivery charges", "is shipping free"],
+     "responses": ["Shipping is free for orders above $50. For smaller orders, a $5 delivery charge applies."]},
+
+    {"tag": "late_delivery",
+     "patterns": ["my order is late", "delivery delayed", "not received my package"],
+     "responses": ["Apologies for the delay. Please share your order ID and I’ll check the reason for the delay."]},
+
+    {"tag": "change_address",
+     "patterns": ["change my address", "update shipping address", "wrong address in order"],
+     "responses": ["Sure! Please share your order ID and the correct address. I’ll help update it."]},
+
+  
+    {"tag": "account_help",
+     "patterns": ["i can't login", "forgot password", "reset password", "trouble signing in", "account locked"],
+     "responses": ["No worries! You can reset your password via the 'Forgot Password' option on the login page."]},
+
+    {"tag": "create_account",
+     "patterns": ["create account", "sign up", "register new account"],
+     "responses": ["You can create an account by clicking 'Sign Up' on the homepage and filling your details."]},
+
+    {"tag": "update_profile",
+     "patterns": ["update my profile", "change my name", "edit my account info"],
+     "responses": ["To update your profile, go to 'My Account' and click 'Edit Profile'."]},
+
+
+    {"tag": "product_info",
+     "patterns": ["tell me about product", "product details", "more info about item", "what does this product do"],
+     "responses": ["Could you share the product name or ID? I’ll fetch its details."]},
+
+    {"tag": "out_of_stock",
+     "patterns": ["item out of stock", "when will it be restocked", "product unavailable"],
+     "responses": ["That item will be restocked soon! You can enable 'Notify Me' to get an alert when it’s back."]},
+
+    {"tag": "compare_products",
+     "patterns": ["compare products", "difference between product A and B", "which product is better"],
+     "responses": ["I can help compare features and prices. Please provide the two product names."]},
+
+    
+    {"tag": "complaint",
+     "patterns": ["i want to complain", "bad service", "product broken", "not happy with purchase"],
+     "responses": ["I’m sorry to hear that. Please describe your issue so I can forward it to the support team."]},
+
+    {"tag": "technical_issue",
+     "patterns": ["app not working", "website down", "error message", "page not loading"],
+     "responses": ["Thanks for reporting. Could you describe the error? Our tech team will look into it."]},
+
+    {"tag": "damaged_product",
+     "patterns": ["received broken item", "item damaged", "product not working", "defective product"],
+     "responses": ["I’m sorry you received a damaged product. Please share your order ID to initiate a replacement."]},
+
+
+    {"tag": "working_hours",
+     "patterns": ["customer care hours", "when are you open", "support hours", "when can i contact support"],
+     "responses": ["Our customer service team is available 24/7 via chat and 9am–6pm by phone."]},
+
+    {"tag": "location",
+     "patterns": ["where are you located", "company address", "store near me", "office location"],
+     "responses": ["We’re an online service based in San Francisco, but we deliver globally!"]},
+
+    {"tag": "return_policy",
+     "patterns": ["return policy", "how long do i have to return", "can i return a product"],
+     "responses": ["You can return any unused product within 30 days for a full refund."]},
+
+    {"tag": "feedback",
+     "patterns": ["give feedback", "leave a review", "rate your service"],
+     "responses": ["We appreciate your feedback! Please share your thoughts through our feedback form."]}
+  ]
+}
